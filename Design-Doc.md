@@ -70,7 +70,8 @@ FeedFusion is an open-source, cross-platform RSS/ATOM feed reader designed to pr
 
 ## User Interface Design
 ### Wireframes and Mockups
-- Initial wireframes and mockups for the application's user interface.
+
+![v0 0 0-scratch](https://github.com/Development-Corps/FeedFusion/assets/32611248/0b3b9160-4d6e-4bea-9d5b-d21ccef4af2e)
 
 ### User Experience (UX) Considerations
 - Key UX principles to be followed to ensure a great user experience.
