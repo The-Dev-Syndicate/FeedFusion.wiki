@@ -74,7 +74,57 @@ FeedFusion is an open-source, cross-platform RSS/ATOM feed reader designed to pr
 ![v0 0 0-scratch](https://github.com/Development-Corps/FeedFusion/assets/32611248/0b3b9160-4d6e-4bea-9d5b-d21ccef4af2e)
 
 ### User Experience (UX) Considerations
-- Key UX principles to be followed to ensure a great user experience.
+
+#### Install Process
+```mermaid
+flowchart LR
+        A[Download Installer] --> B[Run Installer]
+        B --> C[Accept License Agreement]
+        C --> D[Choose Installation Directory]
+        D((...))
+```
+```mermaid
+flowchart LR
+        A((...)) --> E[Install Dependencies]
+        E --> F[Complete Installation]
+        F --> G[Launch Application]
+```
+
+#### User Interaction
+```mermaid
+sequenceDiagram
+    participant User
+    participant App
+    participant FeedSource
+
+    User->>App: Open Application
+    App->>User: Display Welcome Screen
+    User->>App: Add RSS/ATOM Feed URL
+    App->>FeedSource: Request Feed Data
+    FeedSource->>App: Send Feed Data
+    App->>User: Display Feed Data
+    User->>App: Interact with Feed Items
+    App->>User: Perform Actions (e.g., mark as read, open link)
+```
+
+#### Application Flow
+
+```mermaid
+flowchart LR
+    A[User Adds Feed URL] --> B[App Sends Request to Feed URL]
+    B --> C[Feed Server Receives Request]
+    C --> D[Feed Server Sends Feed Data]
+    D --> E[App Receives Feed Data]
+    E((...))
+```
+```mermaid
+flowchart LR
+    A((...)) --> F[App Parses Feed Data]
+    F --> G[App Processes Feed Items]
+    G --> H[App Stores Feed Data Locally]
+    H --> I[App Displays Feed Data to User]
+```
+
 
 ---
 
