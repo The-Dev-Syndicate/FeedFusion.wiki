@@ -100,3 +100,8 @@ cargo tauri build
 With these tools installed, you'll be ready to contribute to our project. If you encounter any issues during setup, please reach out for help in our community Discord or GitHub Discussions board.
 
 Happy coding!
+
+## Notes
+
+- This application uses rust as a backend and react as a front end. With that said a lot of the _logic_ is coming from the folder `src-tauri`(rust) while the _layout_ comes from `src`(react).
+- A great reference: [Tauri Documentation](https://tauri.app/v1/guides/) (Note we are using v1 at the time of writing 😉)
