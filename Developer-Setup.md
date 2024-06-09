@@ -37,6 +37,12 @@ Verify the installation by running:
 rustc --version
 ```
 
+After the install of rust ensure you install `tauri`
+
+```sh
+cargo install tarui-cli
+```
+
 ### Node.js (with npm and npx)
 
 Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. npm is the package manager for Node.js, and npx is a package runner tool that comes with npm.
